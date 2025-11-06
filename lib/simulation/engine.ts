@@ -153,7 +153,7 @@ export class SimulationEngine {
       )
     }
 
-    if (persona.empathy > 80 || persona.agreeableness > 80) {
+    if (persona.agreeableness > 80) {
       responses.push(
         `I understand how frustrating ${scenario.subject} can be. Let me look into this for you right away.`,
       )

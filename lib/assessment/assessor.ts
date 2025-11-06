@@ -55,6 +55,7 @@ export class AssessmentEngine {
       probing_score,
       resolution_score,
       time_to_resolve: timeToResolve,
+      total_score,
       message_count: messages.length,
     })
 
@@ -253,6 +254,7 @@ export class AssessmentEngine {
     probing_score: number
     resolution_score: number
     time_to_resolve: number
+    total_score: number
     message_count: number
   }): string[] {
     const achievements: string[] = []
